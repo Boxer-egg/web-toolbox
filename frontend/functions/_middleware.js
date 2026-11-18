@@ -153,7 +153,15 @@ export async function onRequest(context) {
   const url = new URL(request.url)
   let pathname = url.pathname
 
-  if (request.method !== 'GET' || pathname.startsWith('/api/') || !isPagePath(pathname)) {
+  // The reaction-test app is a self-contained static SPA (own html/css/js,
+  // hash-based routing). Its directory and everything under it are assets,
+  // not toolbox pages — let Pages serve them directly.
+  if (
+    request.method !== 'GET' ||
+    pathname.startsWith('/api/') ||
+    pathname.startsWith('/reaction-test') ||
+    !isPagePath(pathname)
+  ) {
     return next()
   }
 
