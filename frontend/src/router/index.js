@@ -577,6 +577,15 @@ const router = createRouter({
       }
     },
     {
+      path: '/tools/reaction-test',
+      name: 'reaction-test',
+      component: () => import('../views/tools/ReactionTest.vue'),
+      meta: {
+        title: '反应测试 - 电竞能力测试合集',
+        description: '反应速度、点击精准度、追踪、视觉记忆、顺序记忆、数字记忆、舒尔特方格共 7 项电竞/认知能力测试，成绩保存在浏览器本地。'
+      }
+    },
+    {
       path: '/:pathMatch(.*)*',
       name: 'not-found',
       component: Home,

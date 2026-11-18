@@ -230,5 +230,9 @@
   "/tools/ball-x-pit-passives": {
     "title": "BALL x PIT 道具合成表 - 被动道具配方查询工具",
     "description": "BALL x PIT 被动道具合成表，列出基础道具与高级道具的合成配方，支持中英文名称与效果搜索。"
+  },
+  "/tools/reaction-test": {
+    "title": "反应测试 - 电竞能力测试合集",
+    "description": "反应速度、点击精准度、追踪、视觉记忆、顺序记忆、数字记忆、舒尔特方格共 7 项电竞/认知能力测试，成绩保存在浏览器本地。"
   }
 }

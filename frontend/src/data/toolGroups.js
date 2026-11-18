@@ -112,6 +112,7 @@ export const toolGroups = [
     tools: [
       { path: '/tools/ball-x-pit', name: 'BALL x PIT 合成表', icon: '🎱', desc: '弹珠合成路线，点击展开下一级进化', keywords: ['ball', 'pit', 'hecheng', '合成', 'danzu', 'evolve', 'game'] },
       { path: '/tools/ball-x-pit-passives', name: 'BALL x PIT 道具合成', icon: '🧪', desc: '被动道具合成配方，查询合成与参与合成', keywords: ['ball', 'pit', 'daoju', 'passive', 'item', 'hecheng', 'game'] },
+      { path: '/tools/reaction-test', name: '反应测试', icon: '⚡', desc: '反应、瞄准、追踪、记忆等 7 项电竞能力测试', keywords: ['fanying', 'reaction', 'aim', 'tracking', 'memory', 'schulte', 'dianjing', 'ceshi', 'game'] },
     ]
   },
   {
