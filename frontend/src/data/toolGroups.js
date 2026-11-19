@@ -36,6 +36,22 @@ export const toolGroups = [
     ]
   },
   {
+    key: 'reaction',
+    title: '电竞能力测试合集',
+    homeIcon: '⚡',
+    homeDesc: '反应速度、点击精准度、追踪与记忆力等 7 项电竞能力测试',
+    tools: [
+      { path: '/tools/reaction-test', name: '测试首页', icon: '🎮', desc: '7 项电竞能力测试总览与入口', keywords: ['reaction', 'ceshi', 'dianjing', 'test', 'home', 'zonglan'] },
+      { path: '/tools/reaction-test#/reaction', name: '反应速度', icon: '⚡', desc: '屏幕变色后尽快点击，测极限反应时间', keywords: ['fanying', 'reaction', 'sudu', 'speed', 'ms'] },
+      { path: '/tools/reaction-test#/aim', name: '点击精准度', icon: '🎯', desc: '30 秒快速点击随机出现的目标', keywords: ['dianji', 'aim', 'jingzhundu', 'click', 'cps', 'target'] },
+      { path: '/tools/reaction-test#/tracking', name: '追踪', icon: '🖱', desc: '鼠标悬停跟随移动目标 30 秒', keywords: ['zhuizong', 'tracking', 'mouse', 'follow', 'accuracy'] },
+      { path: '/tools/reaction-test#/visual-memory', name: '视觉记忆', icon: '🧩', desc: '按顺序复现网格中亮起的方块', keywords: ['shijue', 'visual', 'memory', 'jiyi', 'grid'] },
+      { path: '/tools/reaction-test#/number-memory', name: '数字记忆', icon: '🔢', desc: '快闪记忆数字串并复现', keywords: ['shuzi', 'number', 'memory', 'jiyi', 'digits'] },
+      { path: '/tools/reaction-test#/sequence', name: '顺序记忆', icon: '📋', desc: '复现 3×3 方块亮起顺序', keywords: ['shunxu', 'sequence', 'memory', 'simon', 'jiyi'] },
+      { path: '/tools/reaction-test#/schulte-grid', name: '舒尔特方格', icon: '🔲', desc: '按 1→N 顺序快速点击方格', keywords: ['shuer', 'schulte', 'grid', 'fangge', 'attention'] },
+    ]
+  },
+  {
     key: 'dev',
     title: '开发工具',
     homeIcon: '💻',
@@ -112,7 +128,6 @@ export const toolGroups = [
     tools: [
       { path: '/tools/ball-x-pit', name: 'BALL x PIT 合成表', icon: '🎱', desc: '弹珠合成路线，点击展开下一级进化', keywords: ['ball', 'pit', 'hecheng', '合成', 'danzu', 'evolve', 'game'] },
       { path: '/tools/ball-x-pit-passives', name: 'BALL x PIT 道具合成', icon: '🧪', desc: '被动道具合成配方，查询合成与参与合成', keywords: ['ball', 'pit', 'daoju', 'passive', 'item', 'hecheng', 'game'] },
-      { path: '/tools/reaction-test', name: '反应测试', icon: '⚡', desc: '反应、瞄准、追踪、记忆等 7 项电竞能力测试', keywords: ['fanying', 'reaction', 'aim', 'tracking', 'memory', 'schulte', 'dianjing', 'ceshi', 'game'] },
     ]
   },
   {

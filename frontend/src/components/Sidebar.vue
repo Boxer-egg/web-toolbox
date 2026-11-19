@@ -50,12 +50,30 @@ const groups = [
 function findActiveGroupTitle() {
   for (const group of groups) {
     if (!group.title) continue
-    const active = group.tools.some(tool =>
-      route.path === tool.path
-    )
+    const active = group.tools.some(isActiveTool)
     if (active) return group.title
   }
   return ''
+}
+
+/**
+ * Split a tool path into its page path and optional inner-app hash.
+ * Tools like /tools/reaction-test#/aim deep-link into the reaction-test
+ * iframe app's own hash route.
+ */
+function splitToolPath(tool) {
+  const i = tool.path.indexOf('#')
+  return i === -1
+    ? { path: tool.path, hash: '' }
+    : { path: tool.path.slice(0, i), hash: tool.path.slice(i) }
+}
+
+/** Active when the page path matches and, for hash links, the inner section matches too. */
+function isActiveTool(tool) {
+  if (route.path !== splitToolPath(tool).path) return false
+  const toolHash = splitToolPath(tool).hash
+  if (!toolHash) return !route.hash
+  return route.hash === toolHash
 }
 
 /** Load saved group expansion state from localStorage. */
@@ -102,7 +120,9 @@ onMounted(() => {
   expandActiveGroup()
 })
 
-watch(() => route.path, expandActiveGroup)
+// fullPath (not just path) so hash-only navigations between deep-linked
+// tools also expand/collapse the right group.
+watch(() => route.fullPath, expandActiveGroup)
 </script>
 
 <template>
@@ -143,7 +163,7 @@ watch(() => route.path, expandActiveGroup)
               :key="tool.path"
               :to="tool.path"
               class="nav-item"
-              :class="{ active: route.path === tool.path }"
+              :class="{ active: isActiveTool(tool) }"
               :title="tool.name"
             >
               <span class="nav-icon">{{ tool.icon }}</span>
@@ -170,7 +190,7 @@ watch(() => route.path, expandActiveGroup)
                 :key="tool.path"
                 :to="tool.path"
                 class="nav-item"
-                :class="{ active: route.path === tool.path }"
+                :class="{ active: isActiveTool(tool) }"
               >
                 <span class="nav-icon">{{ tool.icon }}</span>
                 <span class="nav-text">{{ tool.name }}</span>
