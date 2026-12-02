@@ -586,6 +586,15 @@ const router = createRouter({
       }
     },
     {
+      path: '/tools/tetris',
+      name: 'tetris',
+      component: () => import('../views/tools/TetrisGame.vue'),
+      meta: {
+        title: '俄罗斯方块 - 在线免费小游戏',
+        description: '经典俄罗斯方块在线版，纯前端运行、无需登录，支持键盘与手机触控，最高分保存在浏览器本地。'
+      }
+    },
+    {
       path: '/:pathMatch(.*)*',
       name: 'not-found',
       component: Home,

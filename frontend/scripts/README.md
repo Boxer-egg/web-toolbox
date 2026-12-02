@@ -40,6 +40,14 @@ BASE_URL=http://localhost:5173 npm run test:e2e
 SCREENSHOT_DIR=/tmp/my-shots BASE_URL=https://xxx.dev-web-tools.pages.dev npm run test:e2e
 ```
 
+### 俄罗斯方块小游戏测试
+
+验证游戏页 iframe 加载、开始/硬降/暂停/继续，以及手机视口下的触控按钮。
+
+```bash
+BASE_URL=http://localhost:4173 npm run test:e2e:tetris
+```
+
 ### 完整视觉测试（所有工具截图 + HTML 画廊）
 
 ```bash

@@ -121,6 +121,15 @@ export const toolGroups = [
     ]
   },
   {
+    key: 'minigames',
+    title: '小游戏',
+    homeIcon: '🕹️',
+    homeDesc: '俄罗斯方块等经典小游戏，打开即玩',
+    tools: [
+      { path: '/tools/tetris', name: '俄罗斯方块', icon: '🧱', desc: '经典俄罗斯方块，键盘/触控操作，本地记录最高分', keywords: ['eluosifangkuai', 'tetris', 'youxi', 'game', 'xiaoyouxi', 'fangkuai', 'puzzle'] },
+    ]
+  },
+  {
     key: 'game',
     title: '游戏辅助',
     homeIcon: '🎮',
